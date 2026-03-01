@@ -1,0 +1,44 @@
+ <!DOCTYPE html>
+<html>
+<head>
+<title>Oferta Especial</title>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', 'SEU_PIXEL_AQUI');
+fbq('track', 'PageView');
+</script>
+
+</head>
+
+<body style="font-family: Arial; text-align:center; background:#f4f4f4; padding:30px;">
+
+<h1>🔥 Produto viral com desconto hoje</h1>
+
+<img src="LINK_DA_IMAGEM_DO_PRODUTO" width="300">
+
+<p style="font-size:18px;">
+Esse produto está fazendo muito sucesso e está com um preço promocional hoje.
+</p>
+
+<a href="SEU_LINK_AFILIADO_AQUI"
+onclick="fbq('track','ViewContent');"
+style="background:#ff4d4d;color:white;padding:15px 30px;text-decoration:none;font-size:20px;border-radius:8px;">
+Ver oferta agora
+</a>
+
+</body>
+</html>
