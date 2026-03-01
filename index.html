@@ -1,9 +1,10 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
 <title>Oferta Especial</title>
 
-<!-- Meta Pixel -->
+<!-- Pixel Meta -->
 <script>
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -22,23 +23,94 @@ fbq('init', 'SEU_PIXEL_AQUI');
 fbq('track', 'PageView');
 </script>
 
+<style>
+
+body{
+font-family: Arial;
+background:#f5f6fa;
+margin:0;
+}
+
+.container{
+max-width:500px;
+margin:auto;
+background:white;
+padding:20px;
+margin-top:40px;
+border-radius:12px;
+box-shadow:0px 5px 20px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+h1{
+color:#222;
+font-size:24px;
+}
+
+.preco{
+color:#00a650;
+font-size:26px;
+font-weight:bold;
+margin:10px 0;
+}
+
+img{
+width:100%;
+border-radius:10px;
+}
+
+.botao{
+display:block;
+background:#ff3b3b;
+color:white;
+padding:18px;
+margin-top:20px;
+font-size:20px;
+text-decoration:none;
+border-radius:10px;
+font-weight:bold;
+}
+
+.botao:hover{
+background:#e22a2a;
+}
+
+.texto{
+color:#555;
+font-size:16px;
+margin-top:10px;
+}
+
+</style>
+
 </head>
 
-<body style="font-family: Arial; text-align:center; background:#f4f4f4; padding:30px;">
+<body>
 
-<h1>🔥 Produto viral com desconto hoje</h1>
+<div class="container">
 
-<img src="LINK_DA_IMAGEM_DO_PRODUTO" width="300">
+<h1>🔥 Produto em promoção hoje</h1>
 
-<p style="font-size:18px;">
-Esse produto está fazendo muito sucesso e está com um preço promocional hoje.
-</p>
+<img src="LINK_DA_IMAGEM">
 
-<a href="SEU_LINK_AFILIADO_AQUI"
-onclick="fbq('track','ViewContent');"
-style="background:#ff4d4d;color:white;padding:15px 30px;text-decoration:none;font-size:20px;border-radius:8px;">
-Ver oferta agora
+<div class="preco">
+Aproveite o desconto especial
+</div>
+
+<div class="texto">
+Produto com alta avaliação e entrega rápida.
+Promoção por tempo limitado.
+</div>
+
+<a class="botao"
+href="LINK_AFILIADO"
+onclick="fbq('track','ViewContent');">
+
+VER OFERTA AGORA
+
 </a>
+
+</div>
 
 </body>
 </html>
